@@ -126,5 +126,5 @@ python -m unittest discover -s tests -v
 - `AI Meeting Assistants: Otter.ai vs Fireflies.ai vs Granola`
 - `Cloud Data Warehouses: Snowflake vs Databricks vs BigQuery`
 
-Auethor:
+Auethor:-
 Kaif Ahmad Khan
