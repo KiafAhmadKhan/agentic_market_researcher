@@ -1,0 +1,14 @@
+@"
+# Environment & secrets
+.env
+.streamlit/secrets.toml
+
+# Virtual env & Python cache
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.vscode/
+Thumbs.db
+"@ | Set-Content -Path .gitignore -Encoding ASCII
