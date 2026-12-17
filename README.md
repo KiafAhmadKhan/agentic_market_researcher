@@ -125,3 +125,6 @@ python -m unittest discover -s tests -v
 - `Vector Databases: Pinecone vs Weaviate vs Qdrant`
 - `AI Meeting Assistants: Otter.ai vs Fireflies.ai vs Granola`
 - `Cloud Data Warehouses: Snowflake vs Databricks vs BigQuery`
+
+Auethor:
+Kaif Ahmad Khan
