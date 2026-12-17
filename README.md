@@ -4,6 +4,9 @@ An autonomous multi-step market and competitive intelligence agent built with **
 
 ---
 
+<img width="1717" height="635" alt="image" src="https://github.com/user-attachments/assets/bdfd638e-07fc-4a20-903d-a9800cb2e685" />
+
+
 ## Architecture Overview
 
 ```text
@@ -72,6 +75,9 @@ agentic_market_researcher/
 ---
 
 ## Quickstart & Local Setup
+
+<img width="1710" height="617" alt="image" src="https://github.com/user-attachments/assets/d5e8ec88-6fcf-4d33-8c0b-5d09288aee94" />
+
 
 1. **Create and activate a virtual environment (Python 3.10+):**
    ```bash
